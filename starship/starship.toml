@@ -1,0 +1,28 @@
+add_newline = false
+
+format = "$directory$git_branch $golang$python\n$character"
+
+[cmd_duration]
+disabled = true
+
+[directory]
+style = "fg:#bfb364"
+
+[character]
+success_symbol = "[➜](fg:#bfb364)"
+error_symbol = "[➜](fg:#880101)"
+
+[git_branch]
+always_show_remote = true
+format = "on [$symbol $branch(:$remote_branch)]($style)"
+symbol = ""
+style = "fg:#f14e08"
+
+[golang]
+format = "[$symbol $version]($style)"
+symbol = ""
+
+[python]
+format = "[$symbol $version]($style)"
+symbol = ""
+
