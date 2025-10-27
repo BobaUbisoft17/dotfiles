@@ -39,8 +39,8 @@ vim.keymap.set("i", "<D-Up>", "<esc>:m-2<CR>==gi")
 vim.keymap.set("i", "<D-Down>", "<esc>:m+<CR>==gi")
 
 -- to find files by names and find code
-vim.keymap.set({ "n", "i" }, "<D-f>", "<cmd>Telescope find_files<CR>")
-vim.keymap.set({ "n", "i" }, "<D-g>", "<cmd>Telescope live_grep<CR>")
+vim.keymap.set({ "n", "i" }, ",f", "<cmd>Telescope find_files<CR>")
+vim.keymap.set({ "n", "i" }, ",g", "<cmd>Telescope live_grep<CR>")
 
 -- ctrl+z
 vim.keymap.set("n", "<D-z>", "u")
@@ -77,6 +77,10 @@ vim.keymap.set("n", "<A-h>", "<C-w>h")
 vim.keymap.set("n", "<A-j>", "<C-w>j")
 vim.keymap.set("n", "<A-k>", "<C-w>k")
 vim.keymap.set("n", "<A-l>", "<C-w>l")
+
+-- refresh
+vim.keymap.set("n", "<D-r>", "<cmd>so %<CR>")
+vim.keymap.set("i", "<D-r>", "<esc><cmd>so %<CR>") 
 
 -- set variable for simply use vim-plug
 local Plug = vim.fn["plug#"]
